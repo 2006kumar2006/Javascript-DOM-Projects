@@ -1,0 +1,110 @@
+* {
+     margin: 0;
+     padding: 0;
+     font-family:Arial, Helvetica, sans-serif;
+     box-sizing: border-box; 
+
+}
+
+body {
+    background-color: #0288c3;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    padding: 20px;
+}
+
+.form-container {
+    background-color: #ffffff;
+    width: 100% ;
+    max-width: 460px; 
+    padding: 36px 32px;
+    border-radius: 10px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+h1 {
+    font-size: 35px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 18px;
+    font-weight: 500;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.registrationForm {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+}
+
+input, select {
+    width: 100%;
+    height: 50px;
+    background-color: #cccccc;
+    border: none;
+    border-radius: 6px;
+    padding: 0 16px;
+    font-size: 16px;
+    color: #111111;
+    outline: none;
+    transition: box-shadow 0.2s ease;
+    cursor:text;
+    opacity: 1;
+}
+
+input::placeholder {
+    color: #111111;
+    opacity: 1;
+}
+
+input:focus , select:focus {
+    box-shadow: 0 0 0 2px #006694;
+}
+
+.select-wrapper {
+     position: relative;
+     width: 100%;
+}
+
+select {
+    appearance: none;
+    padding-right: 40px;
+    cursor: pointer;
+}
+
+.select-wrapper::after {
+    content: "";
+    position: absolute;
+    right: 16px;
+    top: 50%;
+    width: 7px;
+    height: 7px;
+    border-right: 2px solid #111111;
+    border-bottom: 2px solid #111111;
+    transform: translateY(-65%) rotate(45deg);
+    pointer-events: none;
+}
+
+.btn {
+  width: 170px;
+  height: 44px;
+  margin: 8px auto 0;
+  background-color: #006694;
+  color: #ffffff;
+  font-size: 17px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+button:hover {
+  background-color: #005277;
+}

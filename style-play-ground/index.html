@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Style Playground</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <section class="controls">
+        <p class="eyebrow">Style Playground</p>
+        <h1>Change the style live</h1>
+
+        <div class="control">
+          <label for="bgColor">Background color</label>
+          <input type="color" id="bgColor" value="#ffffff" />
+        </div>
+
+        <div class="control">
+          <label for="textColor">Text color</label>
+          <input type="color" id="textColor" value="#1f2937" />
+        </div>
+
+        <div class="control">
+          <label for="fontSize">
+            Font size <span id="fontSizeValue">18</span>px
+          </label>
+          <input type="range" id="fontSize" min="12" max="32" value="18" />
+        </div>
+
+        <div class="control">
+          <label for="radius">
+            Border radius <span id="radiusValue">16</span>px
+          </label>
+          <input type="range" id="radius" min="0" max="50" value="16" />
+        </div>
+
+        <div class="control">
+          <label for="padding">
+            Padding <span id="paddingValue">30</span>px
+          </label>
+          <input type="range" id="padding" min="10" max="60" value="30" />
+        </div>
+
+        <div class="control">
+          <label for="fontFamily">Font</label>
+          <select id="fontFamily">
+            <option value="'Segoe UI', Arial, sans-serif">Sans-serif</option>
+            <option value="Georgia, serif">Serif</option>
+            <option value="Consolas, monospace">Monospace</option>
+          </select>
+        </div>
+
+        <label class="check">
+          <input type="checkbox" id="shadow" checked />
+          Show shadow
+        </label>
+
+        <label class="check">
+          <input type="checkbox" id="border" />
+          Show border
+        </label>
+
+        <button type="button" id="reset-btn" class="reset-btn">Reset</button>
+      </section>
+
+      <section class="preview-area">
+        <div id="preview" class="preview">
+          <h2>Preview Card</h2>
+          <p>
+            Move the sliders and pick colors. This card changes instantly using
+            JavaScript.
+          </p>
+          <button type="button" class="card-btn">Sample button</button>
+        </div>
+
+        <pre id="code" class="code"></pre>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>

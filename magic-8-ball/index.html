@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Magic 8 Ball</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <section class="card">
+        <p class="eyebrow">Ask Anything</p>
+        <h1>Magic 8 Ball</h1>
+
+        <div class="ball">
+          <div id="answer" class="answer">8</div>
+        </div>
+
+        <input
+          type="text"
+          id="question"
+          placeholder="Type a yes or no question"
+        />
+        <p id="error" class="error"></p>
+        <button type="button" id="ask">Ask the ball</button>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>

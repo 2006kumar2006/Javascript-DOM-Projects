@@ -1,0 +1,172 @@
+<!--  <meta charset="UTF-8">
+
+<h2>என் வேலைகள்</h2>
+<input id="taskBox" placeholder="புது வேலை">
+<button id="addBtn">சேர்</button>
+<ul id="list"></ul>
+
+<script>
+  const taskBox = document.getElementById("taskBox");
+  const addBtn = document.getElementById("addBtn");
+  const list = document.getElementById("list");
+
+  addBtn.addEventListener("click", function () {
+    if (taskBox.value === "") {
+      return;
+    }
+
+    const item = document.createElement("li");
+    item.textContent = taskBox.value;
+
+    item.addEventListener("click", function () {
+      item.remove();
+    });
+
+    list.appendChild(item);
+    taskBox.value = "";
+  });
+</script> -->
+
+<!-- <!DOCTYPE html>
+<html lang="ta">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>குமாரின் வெப்சைட்</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; background: #0f172a; color: #e2e8f0; }
+    header { text-align: center; padding: 60px 20px; background: #1e293b; }
+    header h1 { font-size: 40px; color: #38bdf8; }
+    header p { margin-top: 10px; font-size: 18px; }
+    section { max-width: 800px; margin: 40px auto; padding: 0 20px; }
+    h2 { color: #38bdf8; margin-bottom: 15px; }
+    .skills { display: flex; gap: 12px; flex-wrap: wrap; }
+    .skill { background: #1e293b; padding: 10px 18px; border-radius: 20px; }
+    button { background: #38bdf8; color: #0f172a; border: none; padding: 10px 20px; border-radius: 8px; font-size: 16px; cursor: pointer; }
+    #message { margin-top: 15px; font-size: 20px; }
+    footer { text-align: center; padding: 20px; background: #1e293b; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>வணக்கம், நான் குமார்</h1>
+    <p>B.Sc. கணினி அறிவியல் மற்றும் செயற்கை நுண்ணறிவு மாணவன்</p>
+  </header>
+
+  <section>
+    <h2>என்னைப் பற்றி</h2>
+    <p>நான் வெப் டெவலப்மென்ட், மெஷின் லேர்னிங், வீடியோ எடிட்டிங் கற்றுக்கொண்டிருக்கிறேன்.</p>
+  </section>
+
+  <section>
+    <h2>என் திறமைகள்</h2>
+    <div class="skills" id="skills"></div>
+  </section>
+
+  <section>
+    <h2>வாழ்த்து சொல்</h2>
+    <input id="nameBox" placeholder="உங்க பேர்">
+    <button id="greetBtn">வணக்கம் சொல்</button>
+    <p id="message"></p>
+  </section>
+
+  <footer>© 2026 குமார்</footer>
+
+  <script>
+    const skills = ["HTML", "CSS", "JavaScript", "Java", "DaVinci Resolve"];
+    const skillsBox = document.getElementById("skills");
+
+    skills.forEach(function (name) {
+      const tag = document.createElement("span");
+      tag.className = "skill";
+      tag.textContent = name;
+      skillsBox.appendChild(tag);
+    });
+
+    const nameBox = document.getElementById("nameBox");
+    const greetBtn = document.getElementById("greetBtn");
+    const message = document.getElementById("message");
+
+    greetBtn.addEventListener("click", function () {
+      if (nameBox.value === "") {
+        message.textContent = "முதல்ல பேர் டைப் பண்ணுங்க";
+      } else {
+        message.textContent = "வணக்கம் " + nameBox.value + "!";
+      }
+    });
+  </script>
+</body>
+</html> --> -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kumar's Website</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; background: #0f172a; color: #e2e8f0; }
+    header { text-align: center; padding: 60px 20px; background: #1e293b; }
+    header h1 { font-size: 40px; color: #38bdf8; }
+    header p { margin-top: 10px; font-size: 18px; }
+    section { max-width: 800px; margin: 40px auto; padding: 0 20px; }
+    h2 { color: #38bdf8; margin-bottom: 15px; }
+    .skills { display: flex; gap: 12px; flex-wrap: wrap; }
+    .skill { background: #1e293b; padding: 10px 18px; border-radius: 20px; }
+    button { background: #38bdf8; color: #0f172a; border: none; padding: 10px 20px; border-radius: 8px; font-size: 16px; cursor: pointer; }
+    #message { margin-top: 15px; font-size: 20px; }
+    footer { text-align: center; padding: 20px; background: #1e293b; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Hello, I'm Kumar</h1>
+    <p>B.Sc. Computer Science and Artificial Intelligence Student</p>
+  </header>
+
+  <section>
+    <h2>About Me</h2>
+    <p>I am learning web development, machine learning, and video editing.</p>
+  </section>
+
+  <section>
+    <h2>My Skills</h2>
+    <div class="skills" id="skills"></div>
+  </section>
+
+  <section>
+    <h2>Say Hello</h2>
+    <input id="nameBox" placeholder="Your name">
+    <button id="greetBtn">Greet</button>
+    <p id="message"></p>
+  </section>
+
+  <footer>© 2026 Kumar</footer>
+
+  <script>
+    const skills = ["HTML", "CSS", "JavaScript", "Java", "DaVinci Resolve"];
+    const skillsBox = document.getElementById("skills");
+
+    skills.forEach(function (name) {
+      const tag = document.createElement("span");
+      tag.className = "skill";
+      tag.textContent = name;
+      skillsBox.appendChild(tag);
+    });
+
+    const nameBox = document.getElementById("nameBox");
+    const greetBtn = document.getElementById("greetBtn");
+    const message = document.getElementById("message");
+
+    greetBtn.addEventListener("click", function () {
+      if (nameBox.value === "") {
+        message.textContent = "Please type your name first";
+      } else {
+        message.textContent = "Hello " + nameBox.value + "!";
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="wrap">
+        <section class="card">
+            <p class="eyebrow">HEALTH TOOL</p>
+            <h1>BMI Calculator</h1>
+            <p class="subtitle">Check your body Mass Index in seconds.</p>
+
+          <div class="field">
+             <label for="unit">Units</label>
+                <select id="unit">
+                    <option value="select" disabled selected hidden>Mode </option>
+                    <option value="Metric">Metric (kg.cm)</option>
+                    <option value="Imperial">Imperial (lb, ihches)</option>
+                </select>
+            </div>
+
+          <div class="row">
+            <div class="field">
+                <label for="weight" id="weight">Weight (kg)</label>
+                <input type="number" placeholder="e.g.  60" id="weight" min="0">
+            </div>
+          
+
+          <div class="field">
+            <label for="height">Height (cm)</label>
+                <input type="number" placeholder="e.g. 166" id="Height" min="0">
+            </div>
+          </div>
+
+         <div class="buttons">
+          <button id="ResetBtn" class="resetBtn">Reset</button>
+        <button id="calculate" class="calculate">Calculate</button>
+          </div>
+
+          <p id="message" class="message"></p>
+
+         
+            <div id="result" class="result">
+                <p class="result-label">YOUR BMI</p>
+                <p id="bmi-value" class="bmi-value">0</p>
+                <p id="category" class="category"></p>
+              </div>
+           
+            <p class="note">
+                BMI is only a general guide. It does not measure body fat or replace advice from a doctor.
+            </p>
+        
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

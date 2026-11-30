@@ -1,0 +1,139 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #1f2430;
+  background-color: #e8ebf0;
+}
+
+.wrap {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+}
+
+.panel {
+  width: min(100%, 440px);
+  padding: 36px 28px 28px;
+  background-color: #ffffff;
+  border-top: 5px solid #475569;
+  border-radius: 16px;
+  box-shadow: 0 16px 40px rgba(31, 36, 48, 0.14);
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #64748b;
+}
+
+h1 {
+  margin: 6px 0 22px;
+  font-size: 26px;
+}
+
+@property --c1 {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: #f97316;
+}
+
+@property --c2 {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: #e11d48;
+}
+
+.preview {
+  height: 190px;
+  padding: 24px;
+  color: #ffffff;
+  background: linear-gradient(135deg, var(--c1), var(--c2));
+  border-radius: 10px;
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.22);
+  transition:
+    --c1 0.3s,
+    --c2 0.3s;
+}
+
+.preview.sunset {
+  --c1: #f97316;
+  --c2: #e11d48;
+}
+
+.preview.ocean {
+  --c1: #0ea5e9;
+  --c2: #1d4ed8;
+}
+
+.preview.plum {
+  --c1: #a855f7;
+  --c2: #6b21a8;
+}
+
+.preview.slate {
+  --c1: #64748b;
+  --c2: #1e293b;
+}
+
+.small {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  opacity: 0.8;
+}
+
+.preview h2 {
+  margin-top: 56px;
+  font-size: 24px;
+}
+
+.label {
+  margin-top: 4px;
+  font-size: 13px;
+  opacity: 0.9;
+}
+
+.swatches {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.swatch {
+  flex: 1;
+  height: 42px;
+  border: 3px solid #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 0 0 1.5px #d6dbe4;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.swatch:hover {
+  transform: translateY(-2px);
+}
+
+.s-sunset {
+  background: linear-gradient(135deg, #f97316, #e11d48);
+}
+
+.s-ocean {
+  background: linear-gradient(135deg, #0ea5e9, #1d4ed8);
+}
+
+.s-plum {
+  background: linear-gradient(135deg, #a855f7, #6b21a8);
+}
+
+.s-slate {
+  background: linear-gradient(135deg, #64748b, #1e293b);
+}

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile Card</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <section class="form">
+        <p class="eyebrow">Live Preview</p>
+        <h1>Profile Card</h1>
+        <label for="name">Name</label>
+        <input
+          type="text"
+          id="name"
+          placeholder="e.g. Sathish Kumar"
+          maxlength="30"
+        />
+        <label for="role">Role</label>
+        <input
+          type="text"
+          id="role"
+          placeholder="e.g. Web Developer"
+          maxlength="30"
+        />
+        <label for="bio">Short bio</label>
+        <textarea
+          id="bio"
+          rows="3"
+          placeholder="Tell us about yourself"
+          maxlength="100"
+        ></textarea>
+      </section>
+
+      <section class="card">
+        <div id="avatar" class="avatar">?</div>
+        <h2 id="card-name">Your Name</h2>
+        <p id="card-role" class="role">Your Role</p>
+        <p id="card-bio" class="bio">Your short bio will appear here.</p>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>

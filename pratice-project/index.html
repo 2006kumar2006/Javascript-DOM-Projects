@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="wrap">
+        <section class="card">
+            <p class="eyebrow">DESIGN TOOL</p>
+            <h1>Grandient Maker</h1>
+
+            <div id="preview" class="preview"></div>
+
+            <div class="colors">
+         <div>
+            <label for="color1">Start</label>
+            <input type="color" id="color1" value="#e11d8f"/>
+         </div>
+
+         <button type="button" id="swap" class="swap" title="Swap colors"> ⇄</button>
+
+         <div>
+            <label for="color2">End</label>
+            <input type="color" id="color2" value="#6d28d9">
+         </div>
+           </div>
+
+           <lable for="angle"> Angle:<b id="angle-value">135</b>° </label>
+            <input type="range" id="angle" min="0" max="360" value="135"/>
+
+           <p id="code" class="code"></p> 
+
+
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
