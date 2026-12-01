@@ -16,6 +16,7 @@ function increment() {
 
 function decrement() {
   count--;
+  color = "#ef4444";
   render();
 }
 
