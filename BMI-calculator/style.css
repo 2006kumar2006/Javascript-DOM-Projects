@@ -113,4 +113,105 @@ select {
     color: #b91c1c;
 }
 
+.buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
 
+.reset-btn,
+.calc-btn {
+    flex: 1;
+    padding: 14;
+    font-size: 15px;
+    font-weight: 700;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+.reset-btn {
+    color: #5c3a21;
+    background-color: transparent;
+    border: 1.5px solid #5c3a21;
+}
+
+.reset-btn:hover {
+    background-color: #f3e6d2;
+}
+
+.calc-btn {
+    color: #fffaf1;
+    background-color: #5c3a21;
+    border: none;
+    transition: tranform 0.15s,
+     box-shadow 0.2s,
+      background-color 0.2s;
+}
+
+.calc-btn:hover {
+    background-color: #7a4a28;
+    transform: translateY(-2);
+    box-shadow: 0 12px 24px rgba(92, 58, 33, 0.35);
+}
+
+.calc-btn:active {
+    transform: translateY(0);
+    box-shadow: none;
+}
+
+.result {
+    display: none;
+    margin-top: 26px;
+    padding: 24px 18px;
+    text-align: center;
+    background-color: #f7efe2;
+    border: 1px solid #e8d8c0;
+    border-radius: 14px;
+}
+
+.result-label {
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: #8a7360;
+}
+
+.bmi-value { 
+    margin: 4px;
+    font-size: 54px;
+    font-weight: 700;
+}
+
+.category {
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.note {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 12px;
+    line-height: 1.5;
+    color: #b09a85;
+}
+
+@media (max-width: 480px) {
+    .card {
+        padding: 38px 20px 30px;
+    }
+
+
+h1 {
+    font-size: 24px;
+}
+
+.row {
+    flex-direction: column;
+    gap: 0;
+}
+
+.bmi-value {
+    font-size: 46px;
+}
+}

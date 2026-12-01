@@ -1,0 +1,88 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: black;
+    color: black;
+}
+
+.wrap {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+
+}
+
+.card{
+    height: 300px;
+    width: 300px;
+    background-color: whitesmoke;
+    border-radius: 30px;
+
+}
+
+h1 {
+    color: black;
+    font: size 30px;
+    font-weight: 900;
+    text-align: center;
+    margin-top: 30px;
+}
+
+.number {
+    display: flex;
+    justify-content: center;
+    margin-top: 25px;
+    font-size: 70px;
+    color: rgb(250, 128, 114);
+    font-weight: 900;
+    
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.add {
+    width: 60px;
+    height: 40px;
+    background-color: green;
+    border-radius: 13px;
+    font-size: 18px;
+    font-weight: 550;
+    border: 1.5px solid greenyellow;
+    cursor: pointer;
+}
+
+.sub {
+      width: 60px;
+    height: 40px;
+    background-color: red;
+    border-radius: 13px;
+    font-size: 25px;
+    font-weight: 600;
+     border: 1.5px solid salmon;
+     cursor: pointer;
+     
+}
+
+.resetBtn {
+    width: 60px;
+    height: 40px;
+    background-color: rgb(253, 228, 9);
+    border-radius: 13px;
+    font-size: 15px;
+    font-weight: 600;
+     border: 1.5px solid rgb(255, 255, 0);
+     cursor: pointer;
+     
+}
+
