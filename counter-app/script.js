@@ -1,26 +1,21 @@
 const number = document.getElementById("number");
-document.getElementById("add").addEventListener("click", increment);
-document.getElementById("sub").addEventListener("click", decrement);
-document.getElementById("resetBtn").addEventListener("click", resetfn);
+const increment = document.getElementById("add");
+const decrement = document.getElementById("sub");
+const resetBtn = document.getElementById("resetBtn");
 
 let count = 0;
 
-function render() {
-  number.textContent = count;
-}
-
-function increment() {
+increment.addEventListener("click", function () {
   count++;
-  render();
-}
+  number.textContent = count;
+});
 
-function decrement() {
+decrement.addEventListener("click", function () {
   count--;
-  color = "#ef4444";
-  render();
-}
+  number.textContent = count;
+});
 
-function resetfn() {
+resetBtn.addEventListener("click", function () {
   count = 0;
-  render();
-}
+  number.textContent = count;
+});
