@@ -56,8 +56,8 @@ async function convert() {
     const rate = data.rates[to];
     const total = amount * rate;
 
-    const formattedAmount = amount.toLocaleString();
-    const formattedTotal = total.toLocaleString(undefined, {
+    const formattedAmount = amount.toLocaleString("en-IN");
+    const formattedTotal = total.toLocaleString("en-IN", {
       maximumFractionDigits: 2,
     });
 
