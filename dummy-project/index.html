@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Expense Traker</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <section class="card">
+        <h1>Expense Tracker</h1>
+
+        <div class="container">
+          <label for="name">Product Name</label>
+          <input type="text" placeholder="Enter the product Name" id="name" />
+
+          <label for="amount">Amount</label>
+          <input type="number" placeholder="Enter the amount" id="amount" />
+
+          <button id="CalBtn">Calculate</button>
+        </div>
+
+        <h1>Total <span id="total">:</span></h1>
+
+        <p id="result"> </p>
+
+        <ul id="list"></ul>
+      </section>
+    </main>
+   <script src="script.js"></script>
+  </body>
+</html>
