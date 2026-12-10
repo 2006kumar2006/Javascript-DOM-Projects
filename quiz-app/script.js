@@ -23,16 +23,25 @@ const questions = [
 
 let count = 0;
 let points = 0;
+let buttons = [];
 
 function showQuestion() {
+  space.innerHTML = "";
+  buttons = [];
+
   space.textContent = questions[count].question;
 
   for (const option of questions[count].options) {
     const btn = document.createElement("button");
     btn.textContent = option;
     space.appendChild(btn);
+    buttons.push(btn);
 
     btn.addEventListener("click", function () {
+      for (const b of buttons) {
+        b.disabled = true;
+      }
+
       if (option === questions[count].answer) {
         points++;
         score.textContent = "Score : " + points;
