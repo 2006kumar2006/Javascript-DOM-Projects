@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pet Gallery</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <section class="card">
+        <p class="eyebrow">Pet Gallery</p>
+        <h1>Meet our pets</h1>
+
+        <img
+          id="main"
+          class="main"
+          src="https://picsum.photos/id/237/700/450"
+          alt="Black Puppy"
+        />
+        <p id="caption" class="caption">Black Puppy</p>
+
+        <div class="thumbs">
+          <img
+            class="thumb"
+            data-id="237"
+            src="https://picsum.photos/id/237/140/100"
+            alt="Black Puppy"
+          />
+          <img
+            class="thumb"
+            data-id="1025"
+            src="https://picsum.photos/id/1025/140/100"
+            alt="Sleepy Pug"
+          />
+          <img
+            class="thumb"
+            data-id="40"
+            src="https://picsum.photos/id/40/140/100"
+            alt="Curious Cat"
+          />
+        </div>
+
+        <button type="button" id="toggle" class="toggle">Hide caption</button>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
